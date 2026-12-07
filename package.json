@@ -5,7 +5,7 @@
   "main": "index.js",
   "scripts": {
     "compile": "tsc",
-    "build": "rm -Rf dist && npm run lint && ts-node ./build.ts",
+    "build": "rm -Rf dist && npm run lint && ts-node ./build.mts",
     "test": "jest",
     "lint": "tsc -noEmit && eslint src *.ts",
     "lint:fix": "npm run lint -- --fix",
@@ -23,7 +23,7 @@
     "@eslint/js": "^9.18.0",
     "@smithy/util-stream": "^4.0.2",
     "@stylistic/eslint-plugin": "^3.0.1",
-    "@types/archiver": "^6.0.3",
+    "@types/archiver": "^8.0.0",
     "@types/aws-lambda": "^8.10.147",
     "@types/jest": "^29.5.14",
     "@types/node": "^22.10.7",
